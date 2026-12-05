@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 13 - Project Category Filter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+  </div>
+
+  <main class="container">
+    <header class="hero-header">
+      <div class="hero-top">
+        <span class="eyebrow">Featured Work</span>
+        <span id="project-count" class="count-pill">4 Projects</span>
+      </div>
+      <h1>Curated <span class="gradient-text">Projects</span></h1>
+      <p class="subtitle">
+        Explore AI, Web, and Fullstack builds with instant category filtering.
+      </p>
+    </header>
+
+    <!-- Filter Bar Container -->
+    <div id="filter-bar" class="filter-bar" role="group" aria-label="Project categories">
+      <button type="button" data-category="all" class="filter-btn active">All</button>
+      <button type="button" data-category="AI" class="filter-btn">AI Projects</button>
+      <button type="button" data-category="Web" class="filter-btn">Web Apps</button>
+      <button type="button" data-category="Fullstack" class="filter-btn">Fullstack</button>
+    </div>
+
+    <!-- Dynamically Rendered Project Grid -->
+    <div id="project-grid" class="project-grid"></div>
+  </main>
+
+  <script src="render.js"></script>
+</body>
+</html>
